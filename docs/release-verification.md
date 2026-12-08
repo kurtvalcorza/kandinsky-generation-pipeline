@@ -102,7 +102,7 @@ Before changing the registry status from `Candidate` to `Release-grade`:
    `IMAGES_PER_PROMPT = 2`, `EPOCHS = 4`, `LEARNING_RATE = 1e-4`, `BATCH_SIZE = 1`, `RUN_ACTIVITY = False`);
 4. verify that the Section 2 carrier reports the revision recorded in `metadata.dimer.generated_from`, and that the
    isolated environment reports CPython 3.12.12 and the locked versions (`torch 2.14.0`, `diffusers 0.40.0`,
-   `transformers 5.17.0`, `peft 0.21.0`) with `'cuda': True`, and that the kernel's own packages were not changed;
+   `transformers 5.20.2`, `peft 0.21.0`) with `'cuda': True`, and that the kernel's own packages were not changed;
 5. verify every default-path stage completes;
 6. verify the exports exist and the interpretation section matches the observed path;
 7. record the notebook Git blob id, commit, runtime, outcome, and observed metrics in the tables below;

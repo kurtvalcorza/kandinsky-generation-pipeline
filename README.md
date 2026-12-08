@@ -9,7 +9,7 @@ DIMER-oriented pipeline for **Kandinsky 2.2 Text-to-Image** (`kandinsky-communit
 - Prior: `kandinsky-community/kandinsky-2-2-prior` at `9fc51ad5732afc5d031724219d22e6c42179c5a8` (shared prior model, CLIP text encoder, CLIP ViT-G image encoder); scorer `laion/CLIP-ViT-B-32-laion2B-s34B-b79K` at `1a25a446712ba5ee05982a381eed697ef9b435cf` (evaluation only)
 - Upstream weight license: **Apache-2.0** for both decoder and prior; MIT for the scorer
 - Upstream task: text-to-image generation at 512 × 512 — a two-stage latent diffusion system: prior maps text to CLIP image embeddings, and decoder UNet denoises latents conditioned on image embeddings
-- Runtime: `diffusers==0.40.0` + `transformers==5.17.0` + `peft==0.21.0` + `torch==2.14.0` — every weight file is safetensors, **nothing is unpickled and no Hub-hosted code is executed**
+- Runtime: `diffusers==0.40.0` + `transformers==5.20.2` + `peft==0.21.0` + `torch==2.14.0` — every weight file is safetensors, **nothing is unpickled and no Hub-hosted code is executed**
 - Repository adaptation: **E2E** (bounded LoRA fine-tuning of the UNet attention projections on captioned images, with a portable safetensors adapter)
 
 ## Two things to know before you start
